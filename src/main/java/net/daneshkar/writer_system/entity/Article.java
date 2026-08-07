@@ -91,4 +91,5 @@ public class Article extends BaseEntity {
                 ", author=" + author +
                 '}';
     }
+
 }

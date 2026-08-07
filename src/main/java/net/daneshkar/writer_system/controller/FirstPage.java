@@ -10,6 +10,9 @@ public class FirstPage {
 
         Scanner scanner = new Scanner(System.in);
 
+        // select storage
+        StorageSelectionPage.select(scanner);
+
         boolean running = true;
 
         while (running) {
@@ -23,7 +26,8 @@ public class FirstPage {
 
                 int choice =
                         Integer.parseInt(
-                                scanner.nextLine());
+                                scanner.nextLine()
+                        );
 
                 switch (choice) {
 
@@ -44,15 +48,23 @@ public class FirstPage {
                         }
                     }
 
-                    case 3 -> running = false;
+                    case 3 -> {
+                        running = false;
+                        System.out.println("Goodbye!");
+                    }
 
                     default ->
                             System.out.println("Invalid choice");
                 }
 
             } catch (NumberFormatException e) {
-                System.out.println("Please enter a number.");
+
+                System.out.println(
+                        "Please enter a number."
+                );
             }
         }
+
+        scanner.close();
     }
 }

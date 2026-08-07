@@ -1,8 +1,9 @@
 package net.daneshkar.writer_system.entity;
 
+import java.io.Serializable;
 import java.util.UUID;
 
-public class BaseEntity {
+public class BaseEntity implements Serializable {
     private final Long id;
 
     public BaseEntity() {
